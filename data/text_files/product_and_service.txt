@@ -1,0 +1,25 @@
+Products and Services
+
+TechNova Solutions provides the following services.
+
+1. Web Development:
+   Development of scalable web applications using
+   modern frontend and backend technologies.
+
+2. Mobile App Development:
+   Development of Android and iOS applications.
+
+3. Cloud Solutions:
+   Cloud migration, infrastructure management,
+   and deployment automation.
+
+4. AI Solutions:
+   Machine learning, natural language processing,
+   chatbots, and generative AI applications.
+
+5. Data Analytics:
+   Business intelligence, dashboards, and
+   predictive analytics.
+
+The AI Solutions department works closely with
+the Data Analytics team.
